@@ -62,4 +62,5 @@ public class WelcomeView extends Application {
         launch(args);
     }
 }
+//nadine
 
